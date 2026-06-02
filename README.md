@@ -1,22 +1,22 @@
-# 🏥 Health Document Reader
+#  Health Document Reader
 
 An AI-powered health analytics platform that helps users upload, analyze, and understand medical documents. The application processes health records, extracts key information, and presents meaningful insights through an interactive dashboard.
 
 ---
 
-## 🚀 Features
+##  Features
 
-* 📄 Upload health documents (CSV, Excel, JSON)
-* 🔍 Automatic data extraction and processing
-* 🤖 AI-powered health insights
-* 📊 Interactive dashboard for data visualization
-* 📚 Upload history management
-* 🔐 User authentication and secure access
-* ⚡ Fast and user-friendly interface
+*  Upload health documents (CSV, Excel, JSON)
+*  Automatic data extraction and processing
+*  AI-powered health insights
+*  Interactive dashboard for data visualization
+*  Upload history management
+*  User authentication and secure access
+*  Fast and user-friendly interface
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Backend
 
@@ -46,7 +46,7 @@ An AI-powered health analytics platform that helps users upload, analyze, and un
 
 ---
 
-## 📂 Supported File Formats
+##  Supported File Formats
 
 * CSV (.csv)
 * Excel (.xlsx, .xls)
@@ -54,7 +54,7 @@ An AI-powered health analytics platform that helps users upload, analyze, and un
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ### Clone the Repository
 
@@ -109,7 +109,7 @@ http://127.0.0.1:8000/
 
 ---
 
-## 🎯 Project Workflow
+##  Project Workflow
 
 1. User uploads a health document.
 2. System validates and processes the file.
@@ -120,7 +120,7 @@ http://127.0.0.1:8000/
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 * PDF support
 * OCR for scanned medical reports
@@ -131,7 +131,7 @@ http://127.0.0.1:8000/
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Ranveer Gade**
 
@@ -139,6 +139,6 @@ B.Tech CSE Student | Machine Learning Enthusiast | Full Stack Developer
 
 ---
 
-## 📜 License
+##  License
 
 This project is developed for learning, research, and educational purposes.
